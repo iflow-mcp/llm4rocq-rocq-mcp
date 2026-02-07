@@ -1,5 +1,5 @@
 [project]
-name = "rocq-mcp"
+name = "iflow-mcp_llm4rocq-rocq-mcp"
 version = "0.1.0"
 description = "Model Context Protocol (MCP) server for Rocq/Coq proof assistant based on Coq-LSP and Petanque"
 authors = [{name = "Guillaume Baudart", email = "guillaume.baudart@inria.fr"}]
